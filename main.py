@@ -1,9 +1,9 @@
 import os
 
 ENTRY = (
-    "Scatter 2 tbsp grated Parmesan in a hot dry pan, crack one egg "
-    "onto the cheese and lid 90 seconds, no flipping: a lacy golden "
-    "crust, jammy yolk, salty crunch in every bite."
+    "Fry one egg in foaming butter over a lacy parmesan crisp: "
+    "the edges shatter, the yolk stays molten and jammy, and salty "
+    "cheese melts into every golden bite: pure bistro bliss."
 )
 
 
@@ -13,7 +13,6 @@ def main():
     target = os.path.join(out_dir, "entry.txt")
     with open(target, "w", encoding="utf-8") as handle:
         handle.write(ENTRY)
-    print(ENTRY)
 
 
 if __name__ == "__main__":
